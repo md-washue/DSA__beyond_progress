@@ -1,10 +1,10 @@
- # Week 2 — Two Pointers + Sliding Window
+﻿ # Week 2 — Two Pointers + Sliding Window
 
  ## Day 1 — Valid Palindrome
 
  ### Problem 1
 
-[solution.py](./01_Basic_two_pointers/problem_1_solution.py)
+[solution.py](./01_basic_two_pointers/problem_1_solution.py)
 
  ## 🔐 Real-life scenario: Security code verification
 
@@ -129,7 +129,7 @@ left →          ← right
 
  ### Problem 2
 
-[solution.py](./02_Two_pointers_on_sorted_data/problem_2_solution.py)
+[solution.py](./02_two_pointers_on_sorted_data/problem_2_solution.py)
 
  ## 🍔 Real-life scenario: Restaurant bill
 
@@ -256,7 +256,7 @@ move right
 
  ### Problem 3
 
-[solution.py](./03_Harder_two_pointers/problem_3_solution.py)
+[solution.py](./03_harder_two_pointers/problem_3_solution.py)
 
 
  ## 🍕 Real-life scenario: Restaurant meal combination
@@ -326,7 +326,7 @@ nums = [-4, -1, -1, 0, 1, 2]
 
  ### Problem 4
 
-[solution.py](./04_Introduction_to_maintaining_a_range/problem_4_solution.py)
+[solution.py](./04_introduction_to_maintaining_a_range/problem_4_solution.py)
 
 
  ## 📈 Real-life scenario: Buying and selling stocks
@@ -493,7 +493,7 @@ possible profit = 6 - 1
 
  ### Problem 5
 
-[solution.py](./05_Variable_sliding_window/problem_5_solution.py)
+[solution.py](./05_variable_sliding_window/problem_5_solution.py)
 
  ## 📱 Real-life scenario: Username validation
 
@@ -607,7 +607,7 @@ a c b
 
  ### Problem 6
 
-[solution.py](./06_Frequency-based_sliding_window/problem_6_solution.py)
+[solution.py](./06_frequency_based_sliding_window/problem_6_solution.py)
 
  ## 🎨 Real-life scenario: Factory label correction
 
@@ -743,13 +743,13 @@ A
 
  ### Problem 7
 
-[solution.py](./07_Mixed_pattern-recognition_problem/problem_7_solution.py)
+[solution.py](./07_mixed_pattern_recognition_problem/problem_7_solution.py)
 
  # Day 7 — Mixed Problem
 
 ### Problem 7
 
-[solution.py](./07_Mixed_pattern-recognition_problem/problem_7_solution.py)
+[solution.py](./07_mixed_pattern_recognition_problem/problem_7_solution.py)
 
 ## 🏭 Real-life scenario: Smart Factory Sensor Analysis
 

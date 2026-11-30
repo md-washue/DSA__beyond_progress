@@ -8,10 +8,14 @@ def is_palindrome(s):
     for p in string.punctuation:
         s=s.replace(p,"")
 
+
     print(s[::-1])
+
+
     if(s == s[::-1]):
         return True
     else:
+        
         return False
     
 

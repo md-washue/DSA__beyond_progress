@@ -1,8 +1,8 @@
-## Day 1 — Classes and Objects
+﻿## Day 1 — Classes and Objects
 
 ### Problem 1
 
-[solution.py](./01_Classes_and_Objects/problem_1_solution.py)
+[solution.py](./01_classes_and_objects/problem_1_solution.py)
 ## 🎓 Real-life scenario: Student Management System
 
 You're building a student management system for a school.
@@ -106,7 +106,7 @@ Answer:
 
 ### Problem 2
 
-[solution.py](./02_Encapsulation/problem_2_solution.py)
+[solution.py](./02_encapsulation/problem_2_solution.py)
 ## 🏦 Real-life scenario: Banking System
 
 You're developing a banking application.
@@ -244,7 +244,7 @@ Answer:
 
 ### Problem 3
 
-[solution.py](./03_Inheritance/problem_3_solution.py)
+[solution.py](./03_inheritance/problem_3_solution.py)
 
 ## 🛒 Real-life scenario: Online Shopping System
 
